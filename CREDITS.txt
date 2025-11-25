@@ -1,0 +1,106 @@
+═══════════════════════════════════════════════════════════════
+                  SYSTEM ANALYSIS TOOL v0.1.0
+═══════════════════════════════════════════════════════════════
+
+AUTHOR INFORMATION
+──────────────────────────────────────────────────────────────
+
+Creator:        xsayfex
+Version:        0.1.0
+Release Date:   November 25, 2025
+License:        MIT License
+Platform:       Windows
+Language:       Python 3.6+
+
+═══════════════════════════════════════════════════════════════
+
+TOOL DESCRIPTION
+──────────────────────────────────────────────────────────────
+
+A comprehensive system analysis and diagnostic tool for Windows
+systems. Available in both CLI and GUI versions.
+
+Features:
+  ✓ System Information Analysis
+  ✓ Hardware Monitoring (CPU, RAM, Disk)
+  ✓ Network Configuration
+  ✓ Security Status Checks
+  ✓ Process Monitoring
+  ✓ Software Inventory
+  ✓ Report Generation (JSON/TXT)
+  ✓ Modern GUI Interface
+  ✓ Dark Theme Design
+
+═══════════════════════════════════════════════════════════════
+
+VERSIONS
+──────────────────────────────────────────────────────────────
+
+CLI Version:    main.py
+  - Command-line interface
+  - Perfect for automation
+  - Lightweight and fast
+  - Remote access friendly
+
+GUI Version:    main_gui.py
+  - Modern graphical interface
+  - 7 interactive tabs
+  - Real-time dashboard
+  - Export functionality
+  - Dark modern theme
+
+═══════════════════════════════════════════════════════════════
+
+COPYRIGHT NOTICE
+──────────────────────────────────────────────────────────────
+
+Copyright (c) 2025 xsayfex
+All rights reserved.
+
+This software is released under the MIT License.
+See LICENSE file for full license text.
+
+═══════════════════════════════════════════════════════════════
+
+THIRD-PARTY LIBRARIES
+──────────────────────────────────────────────────────────────
+
+This tool uses the following open-source libraries:
+
+  • psutil (BSD License)
+    - System and process utilities
+    - Author: Giampaolo Rodola
+    - https://github.com/giampaolo/psutil
+
+  • tkinter (Python Software Foundation License)
+    - GUI framework
+    - Part of Python standard library
+
+═══════════════════════════════════════════════════════════════
+
+CONTACT & SUPPORT
+──────────────────────────────────────────────────────────────
+
+Developer:      xsayfex
+Tool Version:   0.1.0
+Year:           2025
+
+For bug reports, feature requests, or contributions,
+please visit the project repository.
+
+═══════════════════════════════════════════════════════════════
+
+ACKNOWLEDGMENTS
+──────────────────────────────────────────────────────────────
+
+Special thanks to:
+  • Python community for excellent libraries
+  • psutil developers for system monitoring capabilities
+  • Users and testers for feedback
+
+═══════════════════════════════════════════════════════════════
+
+Made with ❤️ by xsayfex
+© 2025 xsayfex - All rights reserved
+
+═══════════════════════════════════════════════════════════════
